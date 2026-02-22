@@ -1,0 +1,44 @@
+{
+  "agent_name": "Scope & Requirements Agent",
+  "agent_id": "699b4d371558055656c1d7b1",
+  "description": "Analyzes client requirements and deal context to produce a structured scope of work with deliverables, assumptions, and exclusions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "scope_summary": "string",
+      "deliverables": [
+        {
+          "item": "string",
+          "description": "string",
+          "phase": "string"
+        }
+      ],
+      "assumptions": [
+        "string"
+      ],
+      "exclusions": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "scope_summary": "Brief overview of the scope",
+      "deliverables": [
+        {
+          "item": "sample string",
+          "description": "sample string",
+          "phase": "sample string"
+        }
+      ],
+      "assumptions": [
+        "sample string"
+      ],
+      "exclusions": [
+        "sample string"
+      ]
+    }
+  }
+}

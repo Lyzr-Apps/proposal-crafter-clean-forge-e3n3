@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Proposal Input Form",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Proposal Orchestrator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "scope_agent",
+      "type": "Agent",
+      "label": "Scope & Requirements Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "pricing_agent",
+      "type": "Agent",
+      "label": "Pricing & Timeline Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "writer_agent",
+      "type": "Agent",
+      "label": "Proposal Writer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Generated Proposal",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "scope_agent" },
+    { "source": "manager_agent", "target": "pricing_agent" },
+    { "source": "manager_agent", "target": "writer_agent" },
+    { "source": "scope_agent", "target": "output_node" },
+    { "source": "pricing_agent", "target": "output_node" },
+    { "source": "writer_agent", "target": "output_node" }
+  ]
+}

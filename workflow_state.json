@@ -1,0 +1,72 @@
+{
+  "agents": [
+    {
+      "node_id": "scope_agent",
+      "agent_id": "699b4d371558055656c1d7b1",
+      "name": "Scope & Requirements Agent",
+      "description": "Analyzes client requirements and deal context to produce a structured scope of work with deliverables, assumptions, and exclusions",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "is_sub_agent": true,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/scope_requirements_agent_response.json"
+    },
+    {
+      "node_id": "pricing_agent",
+      "agent_id": "699b4d3899a581580fa602f8",
+      "name": "Pricing & Timeline Agent",
+      "description": "Generates itemized pricing breakdown with line items, totals, and discount structures plus a phased project timeline with milestones",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "is_sub_agent": true,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/pricing_timeline_agent_response.json"
+    },
+    {
+      "node_id": "writer_agent",
+      "agent_id": "699b4d38efd91aca1f09f64d",
+      "name": "Proposal Writer Agent",
+      "description": "Composes the executive summary, value proposition, company introduction, and terms & conditions sections with polished, persuasive sales language",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "is_sub_agent": true,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/proposal_writer_agent_response.json"
+    },
+    {
+      "node_id": "manager_agent",
+      "agent_id": "699b4d4e99a581580fa602fa",
+      "name": "Proposal Orchestrator",
+      "description": "Coordinates sub-agents to produce a unified sales proposal; routes client context to each specialist, aggregates scope, pricing, timeline, and narrative into a single polished document",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "is_manager": true,
+      "managed_agents": [
+        "699b4d371558055656c1d7b1",
+        "699b4d3899a581580fa602f8",
+        "699b4d38efd91aca1f09f64d"
+      ],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": true,
+      "response_schema_file": "response_schemas/proposal_orchestrator_response.json"
+    }
+  ],
+  "primary_agent_id": "699b4d4e99a581580fa602fa",
+  "rag_ids": [],
+  "schedule_ids": []
+}

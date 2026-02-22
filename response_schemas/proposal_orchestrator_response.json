@@ -1,0 +1,124 @@
+{
+  "agent_name": "Proposal Orchestrator",
+  "agent_id": "699b4d4e99a581580fa602fa",
+  "description": "Coordinates sub-agents to produce a unified sales proposal; routes client context to each specialist, aggregates scope, pricing, timeline, and narrative into a single polished document",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "proposal_title": "string",
+      "client_name": "string",
+      "date": "string",
+      "executive_summary": "string",
+      "value_proposition": "string",
+      "company_introduction": "string",
+      "scope_summary": "string",
+      "deliverables": [
+        {
+          "item": "string",
+          "description": "string",
+          "phase": "string"
+        }
+      ],
+      "assumptions": [
+        "string"
+      ],
+      "exclusions": [
+        "string"
+      ],
+      "line_items": [
+        {
+          "item": "string",
+          "description": "string",
+          "quantity": "number",
+          "unit_price": "number",
+          "subtotal": "number"
+        }
+      ],
+      "subtotal": "number",
+      "discount_percentage": "number",
+      "discount_amount": "number",
+      "total": "number",
+      "currency": "string",
+      "timeline_phases": [
+        {
+          "phase_name": "string",
+          "duration": "string",
+          "milestones": [
+            "string"
+          ],
+          "start_offset": "string"
+        }
+      ],
+      "terms_and_conditions": [
+        {
+          "section": "string",
+          "content": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "proposal_title": "sample string",
+      "client_name": "sample string",
+      "date": "sample string",
+      "executive_summary": "sample string",
+      "value_proposition": "sample string",
+      "company_introduction": "sample string",
+      "scope_summary": "sample string",
+      "deliverables": [
+        {
+          "item": "sample string",
+          "description": "sample string",
+          "phase": "sample string"
+        }
+      ],
+      "assumptions": [
+        "sample string"
+      ],
+      "exclusions": [
+        "sample string"
+      ],
+      "line_items": [
+        {
+          "item": "sample string",
+          "description": "sample string",
+          "quantity": 0,
+          "unit_price": 0,
+          "subtotal": 0
+        }
+      ],
+      "subtotal": 0,
+      "discount_percentage": 0,
+      "discount_amount": 0,
+      "total": 0,
+      "currency": "sample string",
+      "timeline_phases": [
+        {
+          "phase_name": "sample string",
+          "duration": "sample string",
+          "milestones": [
+            "sample string"
+          ],
+          "start_offset": "sample string"
+        }
+      ],
+      "terms_and_conditions": [
+        {
+          "section": "sample string",
+          "content": "sample string"
+        }
+      ]
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
